@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Vestuario Élite</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/0c/Football_pitch_texture.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      color: #fff;
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.7);
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 30px;
+      gap: 20px;
+    }
+
+    .item {
+      background-color: rgba(0, 0, 0, 0.6);
+      border-radius: 10px;
+      width: 250px;
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .item:hover {
+      transform: scale(1.05);
+    }
+
+    .item img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .item h3 {
+      margin: 10px 0;
+      font-size: 1.2em;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.8);
+      text-align: center;
+      padding: 30px;
+      font-size: 1.1em;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 600px) {
+      .item {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>El Vestuario Élite</h1>
+    <p>Tu tienda de camisetas de fútbol</p>
+  </header>
+
+  <section class="gallery">
+    <div class="item">
+      <img src="https://via.placeholder.com/250x250?text=Camiseta+1" alt="Camiseta 1">
+      <h3>Nombre del equipo 1</h3>
+      <p>Precio: €</p>
+    </div>
+    <div class="item">
+      <img src="https://via.placeholder.com/250x250?text=Camiseta+2" alt="Camiseta 2">
+      <h3>Nombre del equipo 2</h3>
+      <p>Precio: €</p>
+    </div>
+    <div class="item">
+      <img src="https://via.placeholder.com/250x250?text=Camiseta+3" alt="Camiseta 3">
+      <h3>Nombre del equipo 3</h3>
+      <p>Precio: €</p>
+    </div>
+  </section>
+
+  <footer>
+    <h2>Contacto</h2>
+    <p>📞 Teléfono: </p>
+    <p>📧 Correo: </p>
+    <p>📱 Redes Sociales: </p>
+  </footer>
+</body>
+</html>
